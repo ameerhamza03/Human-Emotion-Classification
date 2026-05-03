@@ -56,20 +56,3 @@ python app.py
 ```text
 http://127.0.0.1:5000/
 ```
-
-## GitHub Upload Steps
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: facial emotion detection app"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<your-repo-name>.git
-git push -u origin main
-```
-
-Replace `<your-username>` and `<your-repo-name>` with your GitHub details.
-
-## License
-
-You can add your preferred license (MIT is a common choice).
